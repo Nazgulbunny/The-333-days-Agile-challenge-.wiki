@@ -19,4 +19,9 @@ Regarding the IT Security: Defense against the digital dark arts I feel a bit do
 
 Anyway, I was happy about my motivation and I have happy to celebrate the victories. For example, I enjoyed having still time to read a new book that I bought and to spend some time outside.
 
-  
+### Planning Sprint 16.07 - 29.07
+The Goal of this sprint will be complete the IT Security: Defense against the digital dark arts and so the related specialization while keeping up with sports activities and 2 chapters of The Fast Forward MBA in Project Management and related exercises. Nonetheless my velocity id 4 points a sprint, I will try to put 7 points in the next sprint. 
+The planned tasks are: 
+#20
+#19
+#18  
